@@ -1,0 +1,8 @@
+[package]
+name="bootloader"
+version="0.1.0"
+edition="2024"
+[dependencies]
+uefi-raw="0.11"
+common={path="../common"}
+uefi={version="0.35",features=["alloc","global_allocator","panic_handler"]}
